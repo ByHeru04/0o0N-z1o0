@@ -1,7 +1,11 @@
 {
-  "version": "0.3.0",
-  "title": "Pembaruan Tersedia",
-  "subtitle": "Silakan Update Ke Versi Terbaru 😉",
-  "update_url": "https://t.me/AtminNazi_Channel",
-  "show_close_button": false
+  "version_1": "0.3.0",
+  "version_2": "0.3.0",
+  "app_name": "CineFlow",
+  "update_subtitle": "Latest: v0.3.0 - Update",
+  "feature_1": "1. Version Pro Unlocked",
+  "feature_2": "2. No watermark",
+  "feature_3": "3. Filters and effects unlocked",
+  "button_text": "UPDATE NOW 🔥",
+  "update_url": "https://t.me/AtminNazi_Channel"
 }
